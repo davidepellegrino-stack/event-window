@@ -11,6 +11,7 @@ The method is the one from my M1 thesis (market model, estimation window [-200, 
 | 03 | 24 Nov 2026 | [Anthropic IPO: the first-trade buyers](03-anthropic-ipo) | First trade ($111.50) to day-3 close −21.4% (−18.4% net of the Nasdaq-100), 2nd worst of 12 large US IPOs since 2008 |
 | 04 | 26 Nov 2026 | [The largest US IPOs of 2025–26 vs the Nasdaq](04-ipo-class-2025-26) | From the first-day close, 12 of 14 trade lower (median −37.9%) and 14 of 14 trail the Nasdaq Composite (median −42.6 pp) |
 | 05 | 26 Nov 2026 | [The OAT–Bund spread and French bank shares](05-french-banks-oat-spread) | Spread at 147 bp in Oct 2026, widest since Nov 2011; historically −0.76 pp vs euro area banks per 10 bp (t = −2.5), but French banks matched peers in Oct (+0.6 pp) |
+| 06 | 1 Dec 2026 | [Equal weight vs the falling S&P 500, Nov 2026](06-equal-weight-november) | Equal weight minus cap weighted +2.74 pp (RSP vs SPY), the largest of the 54 months since June 2003 with SPY down 2% or more (median −0.45 pp) |
 
 ## Method in one paragraph
 
@@ -25,9 +26,10 @@ cd 02-nvidia-key-person && python event_study.py
 cd ../03-anthropic-ipo && python ipo_first_trade.py
 cd ../04-ipo-class-2025-26 && python ipo_class.py
 cd ../05-french-banks-oat-spread && python french_banks_spread.py
+cd ../06-equal-weight-november && python equal_weight.py
 ```
 
-Nº01 downloads its prices from the CoinGecko public API at run time. Nº02 ships its Yahoo Finance prices in `02-nvidia-key-person/data/`. Nº03 to Nº05 download their data at run time (Yahoo Finance; ECB for Nº05) and ship a copy in their `data/` folders.
+Nº01 downloads its prices from the CoinGecko public API at run time. Nº02 ships its Yahoo Finance prices in `02-nvidia-key-person/data/`. Nº03 to Nº05 download their data at run time (Yahoo Finance; ECB for Nº05) and ship a copy in their `data/` folders. Nº06 downloads Yahoo Finance data at run time and caches it locally.
 
 ## Author
 
