@@ -1,0 +1,10 @@
+kind,label,value,unit,as_of,source
+cds_5y,SoftBank Group 5y CDS,585,bp,2026-12-05 06:30 Tokyo,https://finance.biggo.com/news/8191762c-0ae4-4878-b75e-70839595cdd5
+cds_5y,SoftBank Group 5y CDS,516,bp,2026-11-26 06:30,https://en.sedaily.com/world/2026/11/26/softbank-default-risk-hits-four-year-high-on-ai-bubble-fears
+hist_5y,BB+,2.90,pct,1981-2024,S&P Global Ratings Table 26
+hist_5y,BB,5.05,pct,1981-2024,S&P Global Ratings Table 26
+hist_5y,BB-,8.28,pct,1981-2024,S&P Global Ratings Table 26
+hist_5y,B+,12.88,pct,1981-2024,S&P Global Ratings Table 26
+hist_5y,B,14.69,pct,1981-2024,S&P Global Ratings Table 26
+hist_5y,B-,22.03,pct,1981-2024,S&P Global Ratings Table 26
+hist_5y,CCC/C,46.53,pct,1981-2024,S&P Global Ratings Table 26
