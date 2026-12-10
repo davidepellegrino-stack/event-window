@@ -1,0 +1,6 @@
+peak_date,peak_close,trough_date,trough_close,max_drawdown_pct,days_peak_to_trough,last_status
+2014-09-17,457.33,2015-01-14,178.1,-61.1,119,recovered
+2017-12-16,19497.4,2018-12-15,3236.76,-83.4,364,recovered
+2021-04-13,63503.46,2021-07-20,29807.35,-53.1,98,recovered
+2021-11-08,67566.83,2022-11-21,15787.28,-76.6,378,recovered
+2025-10-06,124752.53,2026-12-05,43018.34,-65.5,425,ongoing
