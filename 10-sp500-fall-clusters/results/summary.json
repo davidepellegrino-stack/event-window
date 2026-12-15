@@ -1,0 +1,24 @@
+{
+ "end": "2026-12-14",
+ "close": 6984.58,
+ "record_close_date": "2026-10-06",
+ "record_close": 7818.93,
+ "below_record_pct": -10.67,
+ "close_10dec": 7046.57,
+ "below_record_10dec_pct": -9.88,
+ "falls_total": 408,
+ "falls_since_1950": 160,
+ "clusters": 30,
+ "clusters_since_1950": 12,
+ "current": {
+  "first": "2026-11-05",
+  "last": "2026-12-10",
+  "falls": 3,
+  "span": 24,
+  "worst": -4.36
+ },
+ "median_span_all": 30.0,
+ "median_span_since_1950": 33.5,
+ "rank_current_by_span_all": 13,
+ "rank_current_by_span_1950": 5
+}
