@@ -1,0 +1,31 @@
+{
+ "hardware": {
+  "n": 10,
+  "up": 8,
+  "median": 23.4,
+  "mean": 42.3,
+  "best": 159.2,
+  "worst": -33.7
+ },
+ "software": {
+  "n": 10,
+  "up": 2,
+  "median": -30.9,
+  "mean": -21.6,
+  "best": 29.4,
+  "worst": -58.3
+ },
+ "basket_hardware_pct": 42.3,
+ "basket_software_pct": -21.7,
+ "basket_hardware_peak": {
+  "date": "2026-10-07",
+  "pct": 131.1
+ },
+ "median_gap_pp": 54.3,
+ "benchmarks": {
+  "SMH": 15.2,
+  "IGV": -9.2,
+  "^NDX": 2.8,
+  "^GSPC": 2.0
+ }
+}

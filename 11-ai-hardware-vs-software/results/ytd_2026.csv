@@ -1,0 +1,25 @@
+group,ticker,name,close_2025_12_31,close_2026_12_14,change_pct
+hardware,NVDA,Nvidia,186.5,123.62,-33.7
+hardware,AVGO,Broadcom,346.1,348.12,0.6
+hardware,AMD,AMD,214.16,408.5,90.7
+hardware,TSM,TSMC,303.89,323.2,6.4
+hardware,MU,Micron,285.41,739.65,159.2
+hardware,DELL,Dell,125.88,298.61,137.2
+hardware,ANET,Arista,131.03,189.23,44.4
+hardware,VRT,Vertiv,162.01,170.58,5.3
+hardware,SMCI,Supermicro,29.27,21.2,-27.6
+hardware,INTC,Intel,36.9,51.86,40.5
+software,MSFT,Microsoft,483.62,428.19,-11.5
+software,ORCL,Oracle,194.91,98.6,-49.4
+software,CRM,Salesforce,264.91,164.5,-37.9
+software,NOW,ServiceNow,153.19,77.99,-49.1
+software,ADBE,Adobe,349.99,204.93,-41.4
+software,PLTR,Palantir,177.75,175.89,-1.0
+software,SNOW,Snowflake,219.36,278.1,26.8
+software,DDOG,Datadog,135.99,176.0,29.4
+software,INTU,Intuit,662.42,276.06,-58.3
+software,WDAY,Workday,214.78,163.14,-24.0
+benchmark,SMH,VanEck Semiconductor ETF,360.13,414.88,15.2
+benchmark,IGV,iShares Expanded Tech-Software ETF,105.69,96.0,-9.2
+benchmark,^NDX,Nasdaq-100,25249.85,25951.63,2.8
+benchmark,^GSPC,S&P 500,6845.5,6984.58,2.0
