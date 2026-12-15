@@ -16,6 +16,7 @@ The method is the one from my M1 thesis (market model, estimation window [-200, 
 | 08 | 8 Dec 2026 | [SoftBank's CDS-implied default probability](08-softbank-cds-implied-default) | Five-year CDS of 585 bp implies a 38.6% risk-neutral default probability at 40% recovery, against 2.90% average five-year default rate for BB+ issuers (S&P, 1981–2024) |
 | 09 | 10 Dec 2026 | [Bitcoin's drawdown from its October 2025 peak](09-bitcoin-drawdown) | Maximum drawdown of the daily close −65.5% (5 Dec 2026, day 425), the third deepest since 2017 after −83.4% (2018) and −76.6% (2022); −59.6% at the 9 Dec close |
 | 10 | 15 Dec 2026 | [Clusters of large S&P 500 daily falls since 1928](10-sp500-fall-clusters) | Falls of 2.9% or more on 5 Nov, 20 Nov and 10 Dec 2026 form a cluster spanning 24 sessions, the 5th shortest of the 12 since 1950 (median 33.5); the 11 earlier ones all begin in Oct 1987 or later |
+| 11 | 15 Dec 2026 | [AI hardware vs AI software stocks, 2026](11-ai-hardware-vs-software) | Equal-weighted baskets of ten each: hardware +42.3%, software −21.7% to the 14 Dec close; hardware peaked at +131.1% on 7 Oct; Nvidia −33.7%, the worst of the hardware group |
 
 ## Method in one paragraph
 
@@ -35,9 +36,10 @@ cd ../07-socgen-extraordinary-buybacks && python event_study.py
 cd ../08-softbank-cds-implied-default && python cds_implied_pd.py
 cd ../09-bitcoin-drawdown && python drawdown.py
 cd ../10-sp500-fall-clusters && python fall_clusters.py
+cd ../11-ai-hardware-vs-software && python ai_split.py
 ```
 
-Nº01 downloads its prices from the CoinGecko public API at run time. Nº02 ships its Yahoo Finance prices in `02-nvidia-key-person/data/`. Nº03 to Nº05 download their data at run time (Yahoo Finance; ECB for Nº05) and ship a copy in their `data/` folders. Nº06 downloads Yahoo Finance data at run time and caches it locally. Nº07 uses Bigdata.com daily closes, which are not redistributed: supply your own price file as described in its folder. Nº08 uses no price series: it computes the default probability from a reported CDS spread, with inputs in its `data/` folder. Nº09 downloads Yahoo Finance BTC-USD daily closes at run time, pinned at the 9 Dec 2026 close. Nº10 downloads Yahoo Finance ^GSPC daily closes at run time, pinned at the 14 Dec 2026 close, and uses the standard library only.
+Nº01 downloads its prices from the CoinGecko public API at run time. Nº02 ships its Yahoo Finance prices in `02-nvidia-key-person/data/`. Nº03 to Nº05 download their data at run time (Yahoo Finance; ECB for Nº05) and ship a copy in their `data/` folders. Nº06 downloads Yahoo Finance data at run time and caches it locally. Nº07 uses Bigdata.com daily closes, which are not redistributed: supply your own price file as described in its folder. Nº08 uses no price series: it computes the default probability from a reported CDS spread, with inputs in its `data/` folder. Nº09 downloads Yahoo Finance BTC-USD daily closes at run time, pinned at the 9 Dec 2026 close. Nº10 downloads Yahoo Finance ^GSPC daily closes at run time, pinned at the 14 Dec 2026 close, and uses the standard library only. Nº11 downloads Yahoo Finance daily closes at run time, pinned at the 14 Dec 2026 close (standard library only).
 
 ## Author
 
