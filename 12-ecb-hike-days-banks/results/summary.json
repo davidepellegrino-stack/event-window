@@ -1,0 +1,44 @@
+{
+ "sessions_since_first_hike": 1107,
+ "all_sessions_share_lagged": 0.4399277326106594,
+ "all_sessions_median_gap_pp": 0.1324799394403664,
+ "all_sessions_median_abs_gap_pp": 0.5559336940660797,
+ "hike_days_median_abs_gap_pp": 0.8149396225792638,
+ "gap_pp": {
+  "lagged": 7,
+  "led": 5,
+  "median": -0.3838,
+  "mean": -0.1327
+ },
+ "gap_total_return_pp": {
+  "lagged": 7,
+  "led": 5,
+  "median": -0.3959,
+  "mean": -0.1707
+ },
+ "market_model_ar_pp": {
+  "lagged": 8,
+  "led": 4,
+  "median": -0.4865,
+  "mean": -0.1638
+ },
+ "gap_0_1_pp": {
+  "lagged": 6,
+  "led": 6,
+  "median": -0.0705,
+  "mean": 0.1284
+ },
+ "french_vs_stoxx50_pp": {
+  "lagged": 7,
+  "led": 5,
+  "median": -0.7483,
+  "mean": -0.4368
+ },
+ "french_vs_banks_pp": {
+  "lagged": 7,
+  "led": 5,
+  "median": -0.3696,
+  "mean": -0.3041
+ },
+ "n_significant_abs_t_gt_1_96": 1
+}
