@@ -2,6 +2,12 @@
 
 About $6.3bn left Binance hot wallets on 29 October 2026. This folder measures how BNB, Binance's own token, reacted relative to Bitcoin.
 
+## Data and method
+
+- Data: CoinGecko public API, daily USD prices at 00:00 UTC for BNB (`binancecoin`) and Bitcoin (`bitcoin`); the return of day d is ln(P(d+1) / P(d)).
+- Market model R_BNB = α + β·R_BTC, estimated on trading days [−200, −20] before the event; abnormal return = actual minus fitted, CAR = sum over the window, t = CAR / (σ_e·√L).
+- Reproduce: `python event_study.py` (needs network access to CoinGecko; writes `results/abnormal_returns.csv`).
+
 ## Results
 
 | Window | CAR | t |
