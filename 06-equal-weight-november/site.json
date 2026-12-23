@@ -2,15 +2,16 @@
   "slug": "equal-weight",
   "date": "2026-12-01",
   "theme": "Equities",
-  "title": "Equal weight beat a falling S&P 500 by the widest gap since 2003",
+  "title": "Equal weight lost 0.28% in November, the S&P 500 lost 3.02%",
   "number": "+2.74 pts",
   "number_label": "equal weight ahead of the index in November 2026",
   "text": [
     "In November 2026 the S&P 500 fund SPY lost 3.02%, while its equal-weighted version, RSP, lost 0.28%.",
-    "That gap is the largest of the 54 months since June 2003 in which SPY fell 2% or more.",
-    "Equal weight is not a natural shelter. It was ahead in only 20 of those 54 months, and the median gap is −0.45 points."
+    "The gap is the largest of the 54 months since June 2003 in which SPY fell 2% or more. It is not a record for every falling month: in October 2026 SPY fell by less than 1% and equal weight finished 5.85 points ahead.",
+    "Equal weight is not a natural shelter. It was ahead in only 20 of those 54 months, and the median gap is −0.45 points.",
+    "Correction, 23 December 2026: the first title called this the widest gap since 2003, without the 2% condition."
   ],
-  "limits": "The record depends on the 2% cut-off. Counting every month with a fall of 1% or more, November ranks second.",
+  "limits": "The record depends on the 2% cut-off. Counting months with a fall of 1% or more, November ranks second; counting every falling month, it ranks fourth of 93.",
   "chart": {
     "type": "column",
     "title": "RSP minus SPY in the 54 months when SPY fell 2% or more, sorted",
