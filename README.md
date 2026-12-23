@@ -2,6 +2,8 @@
 
 One market event, measured. Each issue takes a news event and runs a short event study on it: what did the market actually price, beyond the normal market move?
 
+Read them with their charts at [davide-pellegrino.github.io](https://davide-pellegrino.github.io/). Each folder's `site.json` holds the text and chart of its page.
+
 The method is the one from my M1 thesis (market model, estimation window [-200, -20], abnormal returns and t-statistics). Every issue has its own folder with the code and the results, so anyone can re-run it.
 
 | Nº | Date | Event | Main result |

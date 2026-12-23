@@ -1,0 +1,43 @@
+{
+  "slug": "nvidia-ceo-news",
+  "date": "2026-11-17",
+  "theme": "Equities",
+  "title": "Nvidia lost 13.7% against its peers in two days of CEO news",
+  "number": "−13.7%",
+  "number_label": "abnormal return over 9 and 10 November 2026",
+  "text": [
+    "Nvidia fell 27.5% between 28 October and 16 November 2026, during a wider sell-off in chip stocks. The question is how much of that fall was news about its chief executive.",
+    "Against a basket of five chip peers, the abnormal return on 9 and 10 November was −13.7% (t = −4.7), about $580bn of market value.",
+    "The two other news windows were smaller: −0.6% in late October and −5.3% in mid-November, when he resigned."
+  ],
+  "limits": "Each window bundles several pieces of news, some of them unverified at the time, so the figures measure the combined reaction.",
+  "chart": {
+    "type": "column",
+    "title": "Daily abnormal return of Nvidia against five chip peers",
+    "unit": "%",
+    "decimals": 2,
+    "source": "Yahoo Finance adjusted closes",
+    "rows": [
+      ["20 Oct", -0.34, 0],
+      ["21 Oct", 1.7, 0],
+      ["22 Oct", -2.08, 0],
+      ["23 Oct", -1.2, 0],
+      ["26 Oct", 1.35, 0],
+      ["27 Oct", -0.65, 0],
+      ["28 Oct", -2.2, 0],
+      ["29 Oct", 0.07, 0],
+      ["30 Oct", -0.68, 0],
+      ["2 Nov", 0.4, 0],
+      ["3 Nov", 1.19, 0],
+      ["4 Nov", -2.73, 0],
+      ["5 Nov", -3.4, 0],
+      ["6 Nov", 0.27, 0],
+      ["9 Nov", -7.39, 1],
+      ["10 Nov", -6.26, 1],
+      ["11 Nov", 0.33, 0],
+      ["12 Nov", -5.13, 0],
+      ["13 Nov", -0.15, 0],
+      ["16 Nov", -1.82, 0]
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "societe-generale-buybacks",
+  "date": "2026-12-03",
+  "theme": "Banks and credit",
+  "title": "Société Générale outran its peers on three buyback days",
+  "number": "€4.75bn",
+  "number_label": "extraordinary buybacks announced since July 2025",
+  "text": [
+    "Société Générale announced four extraordinary buybacks between July 2025 and December 2026, €4.75bn in total.",
+    "On the three days that could be measured, the abnormal return against nine euro area banks was +5.95%, +1.95% and +2.44%. The second is not statistically significant.",
+    "Two of the three announcements came with half-year results, so the move cannot be credited to the buyback alone."
+  ],
+  "limits": "Only three events. The December 2026 announcement came after the close and is not measured.",
+  "chart": {
+    "type": "bar",
+    "title": "Abnormal return on the announcement day (blue: significant at 5%)",
+    "unit": "%",
+    "decimals": 2,
+    "show_plus": true,
+    "source": "Bigdata.com daily closes",
+    "rows": [
+      ["31 Jul 2025", 5.95, 1],
+      ["17 Nov 2025", 1.95, 0],
+      ["30 Jul 2026", 2.44, 1]
+    ]
+  }
+}

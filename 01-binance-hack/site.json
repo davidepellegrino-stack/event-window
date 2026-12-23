@@ -1,0 +1,41 @@
+{
+  "slug": "binance-hack",
+  "date": "2026-11-10",
+  "theme": "Crypto",
+  "title": "BNB fell 5.3% more than Bitcoin explains",
+  "number": "−5.3%",
+  "number_label": "abnormal return of BNB on 29 October 2026",
+  "text": [
+    "About $6.3bn left Binance hot wallets on 29 October 2026. BNB, the exchange’s own token, fell 8.2% that day while Bitcoin fell 4.2%.",
+    "Given how BNB usually moves with Bitcoin, 5.3% of that fall is not explained by the market (t = −3.75). That is roughly $5.3bn of market value.",
+    "A week later the cumulative gap was still about −5.2%, but no longer statistically significant."
+  ],
+  "limits": "Bitcoin itself may have fallen partly because of the hack. If so, the true effect is larger than this estimate.",
+  "chart": {
+    "type": "column",
+    "title": "Daily abnormal return of BNB against Bitcoin",
+    "unit": "%",
+    "decimals": 2,
+    "source": "CoinGecko daily prices",
+    "rows": [
+      ["19 Oct", 1.28, 0],
+      ["20 Oct", 0.23, 0],
+      ["21 Oct", -0.37, 0],
+      ["22 Oct", 0.33, 0],
+      ["23 Oct", 1.28, 0],
+      ["24 Oct", 0.25, 0],
+      ["25 Oct", 0.46, 0],
+      ["26 Oct", 0.51, 0],
+      ["27 Oct", -0.47, 0],
+      ["28 Oct", 1.51, 0],
+      ["29 Oct", -5.34, 1],
+      ["30 Oct", 1.4, 0],
+      ["31 Oct", -0.36, 0],
+      ["1 Nov", 0.44, 0],
+      ["2 Nov", -0.48, 0],
+      ["3 Nov", -0.82, 0],
+      ["4 Nov", 0.14, 0],
+      ["5 Nov", -0.15, 0]
+    ]
+  }
+}

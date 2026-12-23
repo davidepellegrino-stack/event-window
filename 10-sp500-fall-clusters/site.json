@@ -1,0 +1,35 @@
+{
+  "slug": "sp500-clusters",
+  "date": "2026-12-15",
+  "theme": "Equities",
+  "title": "The S&P 500 fell 2.9% or more three times in 24 sessions",
+  "number": "24 sessions",
+  "number_label": "from 5 November to 10 December 2026",
+  "text": [
+    "The S&P 500 closed down 2.9% or more on 5 November, 20 November and 10 December 2026.",
+    "Since 1950 there have been 12 clusters like this one, and it is the fifth shortest. The median lasts 33.5 sessions.",
+    "The other 11 all began in October 1987 or later. There were none between 1950 and September 1987."
+  ],
+  "limits": "A boundary case: with a 3% threshold or a 20-session window, this cluster would not count.",
+  "chart": {
+    "type": "bar",
+    "title": "Length of each cluster since 1950, in sessions",
+    "unit": "",
+    "decimals": 0,
+    "source": "Yahoo Finance daily closes since 1927",
+    "rows": [
+      ["Oct 1987, 5 falls", 8, 0],
+      ["Aug 1998, 5 falls", 41, 0],
+      ["Jul 2002, 8 falls", 56, 0],
+      ["Sep 2008, 23 falls", 64, 0],
+      ["Jan 2009, 10 falls", 56, 0],
+      ["May 2010, 3 falls", 20, 0],
+      ["Aug 2011, 6 falls", 34, 0],
+      ["Aug 2015, 3 falls", 7, 0],
+      ["Feb 2020, 14 falls", 40, 0],
+      ["Apr 2022, 7 falls", 33, 0],
+      ["Apr 2025, 3 falls", 5, 0],
+      ["Nov 2026, 3 falls", 24, 1]
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "ipo-class",
+  "date": "2026-11-26",
+  "theme": "IPOs",
+  "title": "12 of 14 large IPOs trade below their first-day close",
+  "number": "12 of 14",
+  "number_label": "below the first-day close on 25 November 2026",
+  "text": [
+    "The sample is the ten largest US IPOs of 2025 and the four largest of 2026, chosen by deal size and not by outcome.",
+    "At the 25 November 2026 close, the median stock was down 37.9% from its first-day close.",
+    "All 14 trailed the Nasdaq Composite over the same window, by a median of 42.6 points."
+  ],
+  "limits": "Windows run from 4 sessions to about 22 months, so the deals are not directly comparable with each other.",
+  "chart": {
+    "type": "bar",
+    "title": "Return from the first-day close to 25 November 2026",
+    "unit": "%",
+    "decimals": 1,
+    "source": "Yahoo Finance; Renaissance Capital for the list of deals",
+    "rows": [
+      ["Figma", -85.2, 0],
+      ["Cerebras", -71.2, 0],
+      ["Bullish", -71.1, 0],
+      ["Klarna", -68.8, 0],
+      ["BETA Technologies", -54.4, 0],
+      ["Venture Global", -51.1, 0],
+      ["Circle", -42.0, 0],
+      ["SK hynix (ADR)", -33.8, 0],
+      ["SpaceX", -20.8, 0],
+      ["Anthropic", -14.8, 0],
+      ["NIQ", -10.9, 0],
+      ["Medline", -1.0, 0],
+      ["SailPoint", 4.0, 0],
+      ["CoreWeave", 6.4, 0]
+    ]
+  }
+}

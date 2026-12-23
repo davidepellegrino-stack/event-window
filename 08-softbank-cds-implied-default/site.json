@@ -1,0 +1,31 @@
+{
+  "slug": "softbank-cds",
+  "date": "2026-12-08",
+  "theme": "Banks and credit",
+  "title": "SoftBank’s CDS priced a 38.6% chance of default in five years",
+  "number": "38.6%",
+  "number_label": "five-year default probability implied by the CDS",
+  "text": [
+    "SoftBank’s five-year CDS stood near 585 bp on 5 December 2026. With a 40% recovery rate, that spread implies a 38.6% probability of default over five years.",
+    "Companies with the same BB+ rating have defaulted 2.9% of the time over five years (S&P, 1981–2024). The implied figure sits between the B− and CCC/C averages.",
+    "The gap is not a forecast. The CDS figure also contains the premium that investors ask for carrying the risk."
+  ],
+  "limits": "One reported quote and a flat hazard rate. The two kinds of probability are not like for like.",
+  "chart": {
+    "type": "bar",
+    "title": "Five-year default probability",
+    "unit": "%",
+    "decimals": 1,
+    "source": "Reported Bloomberg CDS quote; S&P Global Ratings averages, 1981–2024",
+    "rows": [
+      ["SoftBank, implied by CDS", 38.6, 1],
+      ["BB+ average", 2.9, 0],
+      ["BB average", 5.05, 0],
+      ["BB− average", 8.28, 0],
+      ["B+ average", 12.88, 0],
+      ["B average", 14.69, 0],
+      ["B− average", 22.03, 0],
+      ["CCC/C average", 46.53, 0]
+    ]
+  }
+}

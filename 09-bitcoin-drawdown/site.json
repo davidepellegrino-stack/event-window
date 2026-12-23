@@ -1,0 +1,27 @@
+{
+  "slug": "bitcoin-drawdown",
+  "date": "2026-12-10",
+  "theme": "Crypto",
+  "title": "Bitcoin’s 65.5% fall is its third deepest since 2017",
+  "number": "−65.5%",
+  "number_label": "from the October 2025 peak to 5 December 2026",
+  "text": [
+    "Bitcoin closed at $43,018 on 5 December 2026, 65.5% below its peak close of $124,753 on 6 October 2025.",
+    "Of the four falls of more than 50% that began in 2017 or later, only those of 2018 (−83.4%) and 2022 (−76.6%) went deeper.",
+    "It is also the slowest so far: 425 days from peak to trough, against 364 and 378."
+  ],
+  "limits": "Four episodes, daily closes from one vendor. The latest one was still open on 9 December 2026.",
+  "chart": {
+    "type": "bar",
+    "title": "Largest fall from the peak close, by date of the peak",
+    "unit": "%",
+    "decimals": 1,
+    "source": "Yahoo Finance daily closes",
+    "rows": [
+      ["Dec 2017 peak", -83.4, 0],
+      ["Apr 2021 peak", -53.1, 0],
+      ["Nov 2021 peak", -76.6, 0],
+      ["Oct 2025 peak", -65.5, 1]
+    ]
+  }
+}
