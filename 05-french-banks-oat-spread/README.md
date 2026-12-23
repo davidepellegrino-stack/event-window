@@ -19,11 +19,15 @@
 | October 2026: Δspread | +50.7 bp |
 | October 2026: predicted relative return | −3.5 pp |
 | October 2026: actual relative return | +0.6 pp |
+| September 2026: actual relative return (Δspread +15.2 bp) | −3.1 pp |
+| August 2026: actual relative return (Δspread +3.5 bp) | −9.1 pp, the lowest of the 177 months |
 
 Window returns, 31 Aug–25 Nov 2026 (`results/window_returns.csv`): Santander −19.9%, Deutsche Bank −16.1%, Intesa Sanpaolo −15.9%, Commerzbank −15.0%, Crédit Agricole −14.9%, Société Générale −14.6%, euro area banks (EXX1) −14.0%, BBVA −13.6%, ING −13.5%, BNP Paribas −11.3%, UniCredit −9.5%.
 
-**Reading.** Historically, a wider OAT–Bund spread has coincided with French banks underperforming their euro area peers (small but statistically significant slope). In October 2026, the largest monthly widening in the sample, they did not: the sell-off has been European, not French-specific. September (+15 bp, French banks −3.1 pp) was closer to the historical pattern.
+**Reading.** Historically, a wider OAT–Bund spread has coincided with French banks underperforming their euro area peers (small but statistically significant slope). In October 2026, the largest monthly widening in the sample, they did not. The lag had come earlier: −9.1 pp in August and −3.1 pp in September (`results/monthly_regression.csv`). The shares moved before the monthly average of the spread did.
 
-**Caveats.** Monthly data, low R²; one month is one observation; yields are monthly averages while prices are month-end; the spread may keep moving in November (not yet published by the ECB at the time of writing). Equity prices are only one channel: funding spreads and CDS are not covered here.
+**Correction, 23 December 2026.** The first version concluded that the sell-off was European and not French-specific. That reading relied on the window from 31 August, which starts after the August fall of French bank shares. The numbers have not changed; the conclusion has.
+
+**Caveats.** Monthly data, low R²; the window returns depend on the start date (31 August); one month is one observation; yields are monthly averages while prices are month-end; the spread may keep moving in November (not yet published by the ECB at the time of writing). Equity prices are only one channel: funding spreads and CDS are not covered here.
 
 Re-run: `python3 french_banks_spread.py` (downloads data at run time).

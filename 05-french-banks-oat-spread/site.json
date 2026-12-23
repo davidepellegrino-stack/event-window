@@ -2,15 +2,16 @@
   "slug": "oat-bund-spread",
   "date": "2026-11-26",
   "theme": "Banks and credit",
-  "title": "The French spread hit 147 bp, and French bank shares did not lag",
+  "title": "French bank shares lagged before the French spread hit 147 bp",
   "number": "147 bp",
   "number_label": "OAT–Bund spread, October 2026 average",
   "text": [
     "The 10-year OAT–Bund spread averaged 147 bp in October 2026, the widest month since November 2011.",
     "Since 2012, French banks have tended to lag euro area banks when the spread widens, by about 0.76 points for every 10 bp (t = −2.5).",
-    "That pattern pointed to a 3.5-point lag in October. French banks finished 0.6 points ahead instead: the sell-off was European, not specifically French."
+    "That pattern pointed to a 3.5-point lag in October, but French banks finished 0.6 points ahead. The lag had come earlier: 9.1 points in August, the worst of the 177 months in the sample, and 3.1 points in September.",
+    "Correction, 23 December 2026: the first version said that French bank shares did not lag. It measured them from 31 August, so it left out the August fall."
   ],
-  "limits": "Monthly data and a low R² (0.03). Yields are monthly averages, while share prices are month-end.",
+  "limits": "Monthly data and a low R² (0.03). Yields are monthly averages, while share prices are month-end, so a move late in a month shows in the shares first.",
   "chart": {
     "type": "line",
     "title": "10-year OAT–Bund spread, monthly average",
