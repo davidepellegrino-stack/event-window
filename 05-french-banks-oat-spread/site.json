@@ -12,6 +12,9 @@
     "Correction, 23 December 2026: the first version said that French bank shares did not lag. It measured them from 31 August, so it left out the August fall."
   ],
   "limits": "Monthly data and a low R² (0.03). Yields are monthly averages, while share prices are month-end, so a move late in a month shows in the shares first.",
+  "sources": [
+    {"label": "ECB, long-term interest rate statistics", "url": "https://data.ecb.europa.eu/data/datasets/IRS"}
+  ],
   "chart": {
     "type": "line",
     "title": "10-year OAT–Bund spread, monthly average",

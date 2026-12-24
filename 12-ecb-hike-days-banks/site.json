@@ -11,6 +11,10 @@
     "Only one day stands out statistically: 8 September 2022, when banks beat the market."
   ],
   "limits": "Seven out of 12 is compatible with chance. Rate rises are usually priced in, so guidance and other news also move the day.",
+  "event_study": true,
+  "sources": [
+    {"label": "ECB, monetary policy decisions, 10 September 2026", "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260910~314e508016.en.html"}
+  ],
   "chart": {
     "type": "column",
     "title": "Euro area banks minus the Euro Stoxx 50 on each rate-rise day (blue: banks lagged)",

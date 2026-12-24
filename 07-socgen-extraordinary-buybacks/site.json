@@ -11,6 +11,10 @@
     "Two of the three announcements came with half-year results, so the move cannot be credited to the buyback alone."
   ],
   "limits": "Only three events. The December 2026 announcement came after the close and is not measured.",
+  "sources": [
+    {"label": "Société Générale, buyback of €1.25bn, 2 December 2026", "url": "https://globenewswire.com/news-release/2026/12/02/3414241/0/en/societe-generale-extraordinary-share-buy-back-of-eur-1-25-billion.html"},
+    {"label": "Société Générale, buyback of €1bn, 17 November 2025", "url": "https://www.globenewswire.com/news-release/2025/11/17/3188812/0/en/societe-generale-new-additional-share-buy-back-programme-of-eur-1-billion.html"}
+  ],
   "chart": {
     "type": "bar",
     "title": "Abnormal return on the announcement day (blue: significant at 5%)",

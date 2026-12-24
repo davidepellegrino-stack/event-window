@@ -11,6 +11,9 @@
     "The two other news windows were smaller: −0.6% in late October and −5.3% in mid-November, when he resigned."
   ],
   "limits": "Each window bundles several pieces of news, some of them unverified at the time, so the figures measure the combined reaction.",
+  "sources": [
+    {"label": "Nvidia, Form 8-K on the CEO transition, 11 November 2026", "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvda-20261111.htm"}
+  ],
   "chart": {
     "type": "column",
     "title": "Daily abnormal return of Nvidia against five chip peers",

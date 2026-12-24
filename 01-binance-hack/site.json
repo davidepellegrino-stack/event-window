@@ -11,6 +11,9 @@
     "A week later the cumulative gap was still about −5.2%, but no longer statistically significant."
   ],
   "limits": "Bitcoin itself may have fallen partly because of the hack. If so, the true effect is larger than this estimate.",
+  "sources": [
+    {"label": "Al Jazeera on the hack, 30 October 2026", "url": "https://aljazeera.com/economy/2026/10/30/binance-says-2-54bn-in-crypto-funds-frozen-amid-potential-security-issue"}
+  ],
   "chart": {
     "type": "column",
     "title": "Daily abnormal return of BNB against Bitcoin",
