@@ -1,0 +1,110 @@
+{
+ "slug": "anthropic-nasdaq-100-entry",
+ "date": "2026-12-24",
+ "theme": "Equities",
+ "title": "Index funds' deadline to buy Anthropic was its record close",
+ "number": "−$230bn",
+ "number_label": "change in Anthropic's market value in the two sessions after the 18 December close",
+ "text": [
+  "Anthropic joined the Nasdaq-100 before the open on 21 December 2026. Funds that track the index needed the stock by the close on 18 December. That close, $155.07, is its record as of 23 December.",
+  "From the announcement on 3 December to that deadline the shares rose 28.1%, against 0.9% for QQQ, the Nasdaq-100 ETF. They then fell 11.1% in two sessions, about $230bn of market value, and regained 10.9%, about $201bn, on 23 December. First-day moves for three other well-known index entries were −6.5% for Tesla (S&P 500, 2020), −6.8% for SpaceX and +0.2% for Palantir, against −4.2% for Anthropic.",
+  "The price paid at entry is easy to miss. The index adds the stock at the same close, so a fund that buys there shows almost no tracking error, whatever the shares do next."
+ ],
+ "limits": "Four hand-picked names are not a sample, and the comparison does not show that index buying moved the price. Market values use 13.37bn shares, implied by Yahoo Finance's figure for 18 December.",
+ "chart": {
+  "type": "line",
+  "title": "Anthropic, daily close in US dollars, 3 to 23 December 2026",
+  "unit": "",
+  "decimals": 2,
+  "source": "Yahoo Finance",
+  "series": [
+   "Anthropic (USD)"
+  ],
+  "ticks": [
+   "3 Dec",
+   "11 Dec",
+   "18 Dec",
+   "23 Dec"
+  ],
+  "rows": [
+   [
+    "3 Dec",
+    121.04
+   ],
+   [
+    "4 Dec",
+    126
+   ],
+   [
+    "7 Dec",
+    115.68
+   ],
+   [
+    "8 Dec",
+    116.8
+   ],
+   [
+    "9 Dec",
+    118.47
+   ],
+   [
+    "10 Dec",
+    116.2
+   ],
+   [
+    "11 Dec",
+    121.64
+   ],
+   [
+    "14 Dec",
+    123.21
+   ],
+   [
+    "15 Dec",
+    129.22
+   ],
+   [
+    "16 Dec",
+    131.4
+   ],
+   [
+    "17 Dec",
+    137.5
+   ],
+   [
+    "18 Dec",
+    155.07
+   ],
+   [
+    "21 Dec",
+    148.5
+   ],
+   [
+    "22 Dec",
+    137.85
+   ],
+   [
+    "23 Dec",
+    152.91
+   ]
+  ]
+ },
+ "sources": [
+  {
+   "label": "Nasdaq announcement, 3 December 2026",
+   "url": "https://finviz.com/news/430081/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution"
+  },
+  {
+   "label": "S&P Dow Jones Indices on Tesla, 16 November 2020",
+   "url": "https://press.spglobal.com/2020-11-16-Tesla-Set-to-Join-S-P-500"
+  },
+  {
+   "label": "Nasdaq on SpaceX, 26 June 2026",
+   "url": "https://ir.nasdaq.com/node/110646/pdf"
+  },
+  {
+   "label": "Nasdaq on Palantir, 13 December 2024",
+   "url": "https://www.nasdaq.com/press-release/annual-changes-nasdaq-100-indexr-2024-12-13"
+  }
+ ]
+}
