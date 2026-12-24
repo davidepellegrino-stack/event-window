@@ -11,6 +11,9 @@
     "All 14 trailed the Nasdaq Composite over the same window, by a median of 42.6 points."
   ],
   "limits": "Windows run from 4 sessions to about 22 months, so the deals are not directly comparable with each other.",
+  "sources": [
+    {"label": "Renaissance Capital, US IPO Market 2025 Annual Review", "url": "https://www.renaissancecapital.com/review/2025USReview_Public.pdf"}
+  ],
   "chart": {
     "type": "bar",
     "title": "Return from the first-day close to 25 November 2026",

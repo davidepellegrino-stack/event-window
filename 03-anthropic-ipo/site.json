@@ -11,6 +11,9 @@
     "Investors who received shares at the offer price were still up 5.6%."
   ],
   "limits": "Twelve hand-picked IPOs give context. They are not a statistical test.",
+  "sources": [
+    {"label": "Anthropic, pricing of the offering, 18 November 2026", "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"}
+  ],
   "chart": {
     "type": "bar",
     "title": "Return from the first trade to the third close",

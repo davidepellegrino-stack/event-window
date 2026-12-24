@@ -11,6 +11,9 @@
     "The gap is not a forecast. The CDS figure also contains the premium that investors ask for carrying the risk."
   ],
   "limits": "One reported quote and a flat hazard rate. The two kinds of probability are not like for like.",
+  "sources": [
+    {"label": "S&P Global Ratings, 2024 global corporate default study", "url": "https://www.spglobal.com/ratings/en/research/articles/250327-default-transition-and-recovery-2024-annual-global-corporate-default-and-rating-transition-study-13452126"}
+  ],
   "chart": {
     "type": "bar",
     "title": "Five-year default probability",
