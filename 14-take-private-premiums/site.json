@@ -1,0 +1,65 @@
+{
+ "slug": "take-private-premiums",
+ "date": "2026-12-31",
+ "theme": "Equities",
+ "title": "Take-private premiums of 40% fell to 9% against the last close",
+ "number": "9% vs 40%",
+ "number_label": "Premium over the last close before the announcement, against about 40% headline",
+ "text": [
+  "Qiagen and Ströer took the same route to the market: a bid from financial investors, a cash price, and a headline premium of about 40%. EQT offers €46.50 per Qiagen share and I Squared Capital with InfraVia offer €44.75 per Ströer share. Both premiums are measured against an undisturbed close, 8 July for Qiagen and 8 April for Ströer, the last sessions before reports of private equity interest.",
+  "The undisturbed dates are about three and a half and eight months before the announcements. Qiagen rose 29.2% and Ströer 27.7% in between, against 3.0% and 7.0% for the DAX. Against the last close before each announcement (21 October for Qiagen, 8 December for Ströer), the same offer prices are premiums of 8.6% and 9.0%. At the 30 December close the shares were 1.9% and 1.5% below the offers.",
+  "A headline premium describes a price from before the market knew about the deal. The last close before the announcement is the yardstick for what the bidder pays over the price a seller could get that day. Reading both numbers together shows how much of the premium was already in the share price when the offer arrived."
+ ],
+ "limits": "Two deals are not a sample, and the result says nothing about whether either offer is fair or will succeed. Closes are XETRA prices from Yahoo Finance; the undisturbed dates are those stated by the bidders.",
+ "chart": {
+  "type": "bar",
+  "title": "Offer price premium by reference close",
+  "unit": "%",
+  "decimals": 1,
+  "source": "Offer prices from the bidders' releases; XETRA closes, Yahoo Finance, to 30 Dec 2026",
+  "rows": [
+   [
+    "Qiagen vs 8 Jul close",
+    40.3,
+    0
+   ],
+   [
+    "Qiagen vs 21 Oct close",
+    8.6,
+    1
+   ],
+   [
+    "Ströer vs 8 Apr close",
+    39.2,
+    0
+   ],
+   [
+    "Ströer vs 8 Dec close",
+    9.0,
+    1
+   ]
+  ]
+ },
+ "sources": [
+  {
+   "label": "QIAGEN and EQT, takeover offer release, 21 Oct 2026",
+   "url": "https://www.morningstar.com/news/business-wire/20261021677868/qiagen-and-eqt-private-equity-announce-agreement-on-a-recommended-voluntary-all-cash-public-takeover-offer"
+  },
+  {
+   "label": "QIAGEN, SEC filing of the offer announcement",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001015820/000110465926117921/tm2628053d1_ex99-2.htm"
+  },
+  {
+   "label": "Lighthouse BidCo, public takeover offer for Ströer, 9 Dec 2026",
+   "url": "https://www.webdisclosure.com/press-release/i-squared-capital-and-infravia-announce-public-takeover-offer-for-stroer-se-co-kgaa-and-enter-into-investment-agreement-0bweaa7RiAa"
+  },
+  {
+   "label": "Lighthouse BidCo, WpÜG notice, 9 Dec 2026",
+   "url": "https://live.deutsche-boerse.com/nachrichten/EQS-WpUEG-Uebernahmeangebot---Zielgesellschaft-Stroeer-SE---Co-KGaA-Bieter-Lighthouse-BidCo-GmbH-ced42ffd-b419-46a5-b448-c3f7f65023f1"
+  },
+  {
+   "label": "Yahoo Finance daily closes: QIA.DE, SAX.DE, ^GDAXI",
+   "url": "https://finance.yahoo.com/quote/QIA.DE/history/"
+  }
+ ]
+}
