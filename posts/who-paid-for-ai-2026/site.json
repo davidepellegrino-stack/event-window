@@ -1,0 +1,270 @@
+{
+ "slug": "who-paid-for-ai-2026",
+ "date": "2026-12-31",
+ "theme": "Banks and credit",
+ "title": "Who paid for AI in 2026? More and more, the bond market",
+ "number": "$279bn",
+ "number_label": "bonds sold by six tech groups, more than in 2015 to 2024",
+ "text": [
+  "Four groups put money into artificial intelligence in 2026. Amazon, Alphabet, Microsoft and Meta guided to about $730bn of capital expenditure. Venture investors put $480bn into AI companies. Buyers of the two largest IPOs on record, Anthropic ($93.5bn) and SpaceX ($85.7bn), added $179bn.",
+  "The bond market is where the change is largest. Six large technology groups sold $279bn of bonds, more than in the ten years from 2015 to 2024 put together.",
+  "My read: AI is now a credit question as much as an equity one. The spending is growing faster than the cash that pays for it, and lenders are covering a larger part of the difference."
+ ],
+ "limits": "The four amounts overlap and must not be added up: bonds pay for part of the capital expenditure. Not all of that expenditure is for AI. Bond issuance is gross, so part of it may refinance older debt. SpaceX is included because it owns xAI, but it is not only an AI company. Figures after 2026 are forecasts.",
+ "chart": {
+  "type": "bar",
+  "title": "Money put into AI in 2026, by source, in billions of US dollars",
+  "unit": "",
+  "decimals": 0,
+  "source": "Company guidance (midpoint) and IPO releases, PitchBook via San Francisco Examiner, LSEG",
+  "rows": [
+   [
+    "Big Tech capex, 4 companies",
+    730,
+    0
+   ],
+   [
+    "Venture investors",
+    480,
+    0
+   ],
+   [
+    "Big Tech bonds, 6 companies",
+    279,
+    1
+   ],
+   [
+    "Buyers of two IPOs",
+    179,
+    0
+   ]
+  ]
+ },
+ "sections": [
+  {
+   "h": "One year of bonds against ten",
+   "text": [
+    "Between 2015 and 2024 Alphabet, Amazon, Alibaba, Meta, Microsoft and Oracle sold $25.5bn of bonds in an average year, all six together. In 2025 they sold $108.1bn. In 2026 they had already sold $279.0bn when LSEG published its count on 24 November: 2.6 times the whole of 2025.",
+    "On the same count they were about 15% of all US investment-grade bonds sold in 2026, to the end of September."
+   ],
+   "chart": {
+    "type": "column",
+    "title": "Bonds sold by the six groups, in billions of US dollars",
+    "unit": "bn",
+    "decimals": 1,
+    "source": "LSEG, gross bond issuance, published 24 November 2026",
+    "rows": [
+     [
+      "2015 to 2024, a year",
+      25.5,
+      0
+     ],
+     [
+      "2025",
+      108.1,
+      0
+     ],
+     [
+      "2026",
+      279.0,
+      1
+     ]
+    ],
+    "own_calculations": false
+   }
+  },
+  {
+   "h": "Who borrowed, and for how long",
+   "text": [
+    "A second count, made deal by deal from SEC documents, gives $288.6bn for five US companies to 15 December. Amazon and Alphabet are 62% of it. The total is not the same as LSEG’s because the end date and the list of companies are different.",
+    "Almost a third of the money is due in 20 years or more. Alphabet went furthest: £1bn that matures in 100 years, with a coupon of 6.125%. The data centres it helps to pay for are likely to need new chips long before that."
+   ],
+   "chart": {
+    "type": "bar",
+    "title": "Bonds sold in 2026 to 15 December, in billions of US dollars",
+    "unit": "bn",
+    "decimals": 1,
+    "source": "Yield Theory, from SEC pricing documents",
+    "rows": [
+     [
+      "Amazon",
+      94.6,
+      1
+     ],
+     [
+      "Alphabet",
+      83.8,
+      1
+     ],
+     [
+      "Meta",
+      50.1,
+      0
+     ],
+     [
+      "Oracle",
+      35.0,
+      0
+     ],
+     [
+      "Microsoft",
+      25.0,
+      0
+     ]
+    ],
+    "own_calculations": false
+   }
+  },
+  {
+   "h": "Why the cash is not enough",
+   "text": [
+    "Free cash flow is what remains of the cash from the business after capital expenditure. LSEG shows it going from a $209bn surplus in 2025 to a forecast $189bn deficit in 2027 for the six groups together.",
+    "The chart shows where that comes from. Capital expenditure used to take about 40% of operating cash flow. It is expected to take about all of it in 2026 and 115% in 2027. Anything above 100% has to come from reserves, new debt or new shares."
+   ],
+   "chart": {
+    "type": "column",
+    "title": "Capital expenditure as a share of operating cash flow, six groups (2026 to 2029: forecasts)",
+    "unit": "%",
+    "decimals": 0,
+    "source": "LSEG, financial years, published 24 November 2026",
+    "rows": [
+     [
+      "Past average",
+      40,
+      0
+     ],
+     [
+      "2026",
+      100,
+      0
+     ],
+     [
+      "2027",
+      115,
+      1
+     ],
+     [
+      "2028",
+      100,
+      0
+     ],
+     [
+      "2029",
+      80,
+      0
+     ]
+    ],
+    "own_calculations": false
+   }
+  },
+  {
+   "h": "Shareholders did not all gain",
+   "text": [
+    "The money reached the companies that sell the hardware, but their shares did not move together. Of ten large names, eight rose in 2026 and two fell. The median gain is 33.5%.",
+    "Dell rose 185.5% and Nvidia, the largest of them, fell 26.7%. The ten are my own selection, the same as in my analysis of 15 December, not an index."
+   ],
+   "chart": {
+    "type": "bar",
+    "title": "Share price change, 31 December 2025 to 30 December 2026",
+    "unit": "%",
+    "decimals": 1,
+    "source": "Yahoo Finance daily closes, without dividends",
+    "rows": [
+     [
+      "Dell",
+      185.5,
+      1
+     ],
+     [
+      "Micron",
+      144.6,
+      0
+     ],
+     [
+      "AMD",
+      120.9,
+      0
+     ],
+     [
+      "Arista",
+      78.0,
+      0
+     ],
+     [
+      "Intel",
+      53.3,
+      0
+     ],
+     [
+      "Broadcom",
+      13.8,
+      0
+     ],
+     [
+      "TSMC",
+      12.3,
+      0
+     ],
+     [
+      "Vertiv",
+      11.5,
+      0
+     ],
+     [
+      "Supermicro",
+      -10.9,
+      0
+     ],
+     [
+      "Nvidia",
+      -26.7,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "h": "How each number is built",
+   "text": [
+    "Capital expenditure: the midpoints of the 2026 guidance that the companies gave with their third-quarter results. Amazon about $220bn, Alphabet $195bn to $205bn, Microsoft about $170bn, Meta $135bn to $145bn. 220 + 200 + 170 + 140 = 730.",
+    "Venture capital: PitchBook’s count to mid-December, $480.5bn, with a broad definition of an AI company. One round, OpenAI’s $122bn, is a quarter of it.",
+    "IPOs: total proceeds with the over-allotment shares, from the two companies’ releases. 93.5 + 85.7 = 179.2.",
+    "Bonds, 2015 to 2024: the LSEG average times ten. 25.5 × 10 = 255, against 279 in 2026."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Bond issuance, cash flow and capital expenditure: LSEG, 24 November 2026",
+   "url": "https://www.lseg.com/en/insights/data-analytics/data-center-financing-will-the-growth-continue"
+  },
+  {
+   "label": "Bonds by company, from SEC documents: Yield Theory",
+   "url": "https://www.yieldtheory.app/research/hyperscaler-bond-issuance"
+  },
+  {
+   "label": "Capital expenditure guidance by company: Data Center Scope, October 2026",
+   "url": "https://datacenterscope.com/ai-infrastructure/hyperscaler-capex-2026/"
+  },
+  {
+   "label": "Venture capital: PitchBook via San Francisco Examiner",
+   "url": "https://www.sfexaminer.com/news/technology/2026-saw-unprecedented-ai-investment-despite-growing-risk/article_f8c7202a-2eda-40e5-84c2-27608f836778.html"
+  },
+  {
+   "label": "Anthropic, closing of the IPO, 20 November 2026",
+   "url": "https://www.anthropic.com/news/ipo-close"
+  },
+  {
+   "label": "SpaceX, closing of the IPO, 15 June 2026",
+   "url": "https://s21.q4cdn.com/184289198/files/doc_news/2026/Jun/15/Apex-Greenshoe-Press-Release-FINAL.pdf"
+  },
+  {
+   "label": "Alphabet’s 100-year bond: RTE and Reuters, 11 February 2026",
+   "url": "https://www.rte.ie/news/business/2026/0211/1557832-alphabet-sells-rare-100-year-bond-to-fund-ai-expansion"
+  },
+  {
+   "label": "Share prices: Yahoo Finance, for example Dell",
+   "url": "https://finance.yahoo.com/quote/DELL/history/"
+  }
+ ]
+}
