@@ -1,0 +1,3 @@
+deal,ticker,bidder,offer,undisturbed_date,undisturbed_close,pre_offer_date,pre_offer_close,premium_undisturbed_pct,premium_pre_offer_pct,runup_pct,dax_pct,runup_net_of_dax_pct,last_date,last_close,last_vs_offer_pct
+Qiagen,QIA.DE,EQT XI,46.5,2026-07-08,33.15,2026-10-21,42.82,40.27,8.59,29.17,3.0,25.4,2026-12-30,45.6,-1.94
+Stroer,SAX.DE,I Squared / InfraVia,44.75,2026-04-08,32.14,2026-12-08,41.04,39.23,9.04,27.69,6.97,19.37,2026-12-30,44.08,-1.5
